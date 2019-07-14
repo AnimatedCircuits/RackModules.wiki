@@ -21,5 +21,6 @@ The Offset parameter can be CV modulated thanks to the *OFFSET CV input* and the
 
 You can tell Folding the polarity (bipolar : -5..5V or unipolar: 0..10V) of the CV signal by clicking on the *BI switch* above the OFFSET label.
 
-## Output signal
-The  OUT  port outputs the folded signal.
+## Input and Output signals
+The IN port is assumed to be an audio or bipolar CV signal (-5..5V).
+The  OUT  port outputs the folded signal, in the audio or bipolar CV range (-5..5V).
